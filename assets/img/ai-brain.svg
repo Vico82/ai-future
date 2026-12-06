@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" role="img" aria-labelledby="t">
+  <title id="t">Creier digital alcătuit din circuite și conexiuni neuronale</title>
+  <defs>
+    <linearGradient id="a" x1="60" y1="60" x2="340" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2ee6ff"/><stop offset=".5" stop-color="#3b82ff"/><stop offset="1" stop-color="#a855ff"/>
+    </linearGradient>
+    <radialGradient id="core" cx="200" cy="200" r="150" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7c3aed" stop-opacity=".55"/><stop offset="1" stop-color="#04060f" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <circle cx="200" cy="200" r="170" fill="url(#core)"/>
+  <circle cx="200" cy="200" r="150" stroke="url(#a)" stroke-opacity=".25" stroke-dasharray="4 10"/>
+  <g filter="url(#glow)" stroke="url(#a)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- emisfera stângă -->
+    <path d="M196 92c-18-14-48-12-62 6-20-2-38 14-38 34-18 8-26 30-18 48-12 14-10 38 6 50-2 22 14 40 36 42 8 20 32 30 52 22 10 8 18 10 24 10z"/>
+    <!-- emisfera dreaptă -->
+    <path d="M204 92c18-14 48-12 62 6 20-2 38 14 38 34 18 8 26 30 18 48 12 14 10 38-6 50 2 22-14 40-36 42-8 20-32 30-52 22-10 8-18 10-24 10z"/>
+    <path d="M200 92v212"/>
+  </g>
+  <g stroke="url(#a)" stroke-width="2.5" stroke-linecap="round" opacity=".9">
+    <path d="M200 130h-40l-20 20h-24"/><path d="M200 170h-56l-16 16"/><path d="M200 210h-36l-24 24h-30"/>
+    <path d="M200 250h-50l-14 14"/><path d="M160 130v-18"/><path d="M164 210v-22"/>
+    <path d="M200 130h40l20 20h24"/><path d="M200 170h56l16 16"/><path d="M200 210h36l24 24h30"/>
+    <path d="M200 250h50l14 14"/><path d="M240 130v-18"/><path d="M236 210v-22"/>
+  </g>
+  <g fill="#2ee6ff" filter="url(#glow)">
+    <circle cx="116" cy="150" r="5"/><circle cx="128" cy="186" r="5"/><circle cx="110" cy="234" r="5"/>
+    <circle cx="136" cy="264" r="5"/><circle cx="160" cy="112" r="5"/><circle cx="164" cy="188" r="5"/>
+  </g>
+  <g fill="#a855ff" filter="url(#glow)">
+    <circle cx="284" cy="150" r="5"/><circle cx="272" cy="186" r="5"/><circle cx="290" cy="234" r="5"/>
+    <circle cx="264" cy="264" r="5"/><circle cx="240" cy="112" r="5"/><circle cx="236" cy="188" r="5"/>
+  </g>
+  <circle cx="200" cy="200" r="16" fill="#04060f" stroke="url(#a)" stroke-width="3" filter="url(#glow)"/>
+  <circle cx="200" cy="200" r="6" fill="#fff">
+    <animate attributeName="r" values="5;8;5" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" fill="none" role="img" aria-labelledby="t">
+  <title id="t">Oraș futurist cu clădiri luminoase și drone</title>
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="480" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#2ee6ff"/><stop offset="1" stop-color="#a855ff"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#16204d"/><stop offset="1" stop-color="#070b1c"/></linearGradient>
+    <radialGradient id="sun" cx="240" cy="200" r="170" gradientUnits="userSpaceOnUse"><stop stop-color="#a855ff" stop-opacity=".6"/><stop offset=".5" stop-color="#3b82ff" stop-opacity=".2"/><stop offset="1" stop-color="#04060f" stop-opacity="0"/></radialGradient>
+    <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="bl"/><feMerge><feMergeNode in="bl"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <circle cx="240" cy="200" r="170" fill="url(#sun)"/>
+  <circle cx="240" cy="190" r="80" stroke="url(#a)" stroke-width="2" opacity=".6"/>
+  <g fill="url(#b)" stroke="url(#a)" stroke-width="2.5">
+    <path d="M60 340V200l30-20v160z"/><path d="M100 340V150h44v190z"/><path d="M154 340V110l26-30 26 30v230z"/>
+    <path d="M216 340V60h48v280z"/><path d="M274 340V120l40 20v200z"/><path d="M324 340V170h40v170z"/><path d="M374 340V220l40-20v140z"/>
+  </g>
+  <path d="M240 60V24" stroke="url(#a)" stroke-width="3"/><circle cx="240" cy="20" r="6" fill="#ff4fd8" filter="url(#g)"><animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+  <g fill="#2ee6ff" opacity=".85">
+    <rect x="110" y="170" width="8" height="8"/><rect x="126" y="170" width="8" height="8"/><rect x="110" y="200" width="8" height="8"/><rect x="126" y="230" width="8" height="8"/>
+    <rect x="226" y="90" width="8" height="8"/><rect x="246" y="90" width="8" height="8"/><rect x="226" y="130" width="8" height="8"/><rect x="246" y="170" width="8" height="8"/><rect x="226" y="210" width="8" height="8"/><rect x="246" y="250" width="8" height="8"/>
+    <rect x="334" y="190" width="8" height="8"/><rect x="348" y="220" width="8" height="8"/>
+  </g>
+  <g fill="#a855ff" opacity=".85">
+    <rect x="166" y="130" width="8" height="8"/><rect x="186" y="160" width="8" height="8"/><rect x="166" y="200" width="8" height="8"/><rect x="186" y="250" width="8" height="8"/>
+    <rect x="286" y="150" width="8" height="8"/><rect x="300" y="190" width="8" height="8"/><rect x="286" y="240" width="8" height="8"/><rect x="386" y="240" width="8" height="8"/>
+  </g>
+  <path d="M30 340h420" stroke="url(#a)" stroke-width="3" filter="url(#g)"/>
+  <g stroke="url(#a)" stroke-opacity=".3"><path d="M240 340 60 400M240 340 160 400M240 340 320 400M240 340 420 400"/></g>
+  <g filter="url(#g)">
+    <g><path d="M-14 0h28M0 0v6" stroke="#2ee6ff" stroke-width="3" stroke-linecap="round"/><circle cy="9" r="4" fill="#2ee6ff"/>
+      <animateMotion path="M60 90 C 160 40, 320 140, 430 70" dur="7s" repeatCount="indefinite"/></g>
+    <g><path d="M-12 0h24M0 0v5" stroke="#ff4fd8" stroke-width="3" stroke-linecap="round"/><circle cy="8" r="3.5" fill="#ff4fd8"/>
+      <animateMotion path="M430 120 C 320 60, 160 160, 50 110" dur="9s" repeatCount="indefinite"/></g>
+  </g>
+</svg>

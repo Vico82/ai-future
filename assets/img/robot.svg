@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" role="img" aria-labelledby="t">
+  <title id="t">Robot futurist cu ochi luminoși</title>
+  <defs>
+    <linearGradient id="a" x1="100" y1="60" x2="300" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2ee6ff"/><stop offset=".5" stop-color="#3b82ff"/><stop offset="1" stop-color="#a855ff"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#16204d"/><stop offset="1" stop-color="#0a0f28"/></linearGradient>
+    <radialGradient id="halo" cx="200" cy="200" r="180" gradientUnits="userSpaceOnUse"><stop stop-color="#3b82ff" stop-opacity=".35"/><stop offset="1" stop-color="#04060f" stop-opacity="0"/></radialGradient>
+    <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <circle cx="200" cy="200" r="180" fill="url(#halo)"/>
+  <path d="M200 52v28" stroke="url(#a)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="200" cy="46" r="9" fill="#2ee6ff" filter="url(#g)"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <rect x="110" y="80" width="180" height="140" rx="44" fill="url(#body)" stroke="url(#a)" stroke-width="4"/>
+  <rect x="88" y="128" width="22" height="46" rx="10" fill="url(#body)" stroke="url(#a)" stroke-width="3"/>
+  <rect x="290" y="128" width="22" height="46" rx="10" fill="url(#body)" stroke="url(#a)" stroke-width="3"/>
+  <rect x="134" y="112" width="132" height="70" rx="30" fill="#04060f" stroke="#3b82ff" stroke-opacity=".5" stroke-width="2"/>
+  <g filter="url(#g)" fill="#2ee6ff">
+    <ellipse cx="174" cy="146" rx="13" ry="13"><animate attributeName="ry" values="13;1.5;13" keyTimes="0;.05;.1" dur="4s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="226" cy="146" rx="13" ry="13"><animate attributeName="ry" values="13;1.5;13" keyTimes="0;.05;.1" dur="4s" repeatCount="indefinite"/></ellipse>
+  </g>
+  <path d="M182 196q18 10 36 0" stroke="#a855ff" stroke-width="4" stroke-linecap="round" filter="url(#g)"/>
+  <rect x="180" y="220" width="40" height="16" fill="url(#body)" stroke="url(#a)" stroke-width="3"/>
+  <rect x="124" y="236" width="152" height="112" rx="32" fill="url(#body)" stroke="url(#a)" stroke-width="4"/>
+  <circle cx="200" cy="288" r="22" fill="#04060f" stroke="url(#a)" stroke-width="3"/>
+  <circle cx="200" cy="288" r="9" fill="#a855ff" filter="url(#g)"><animate attributeName="r" values="7;11;7" dur="2s" repeatCount="indefinite"/></circle>
+  <g stroke="#3b82ff" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"><path d="M144 266h20M144 280h14M236 266h20M242 280h14M144 314h18M238 314h18"/></g>
+  <path d="M124 260c-30 6-44 30-44 60" stroke="url(#a)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M276 260c30 6 44 30 44 60" stroke="url(#a)" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="80" cy="330" r="12" fill="#0a0f28" stroke="#2ee6ff" stroke-width="3"/>
+  <circle cx="320" cy="330" r="12" fill="#0a0f28" stroke="#a855ff" stroke-width="3"/>
+</svg>

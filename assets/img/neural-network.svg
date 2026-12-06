@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none" role="img" aria-labelledby="t">
+  <title id="t">Schema unei rețele neuronale: strat de intrare, straturi ascunse și strat de ieșire</title>
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2ee6ff"/><stop offset="1" stop-color="#a855ff"/>
+    </linearGradient>
+    <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g stroke="url(#l)" stroke-opacity=".35" stroke-width="1.2">
+    <path d="M70 70 190 50M70 70 190 120M70 70 190 190M70 70 190 260M70 160 190 50M70 160 190 120M70 160 190 190M70 160 190 260M70 250 190 50M70 250 190 120M70 250 190 190M70 250 190 260"/>
+    <path d="M190 50 300 80M190 50 300 160M190 50 300 240M190 120 300 80M190 120 300 160M190 120 300 240M190 190 300 80M190 190 300 160M190 190 300 240M190 260 300 80M190 260 300 160M190 260 300 240"/>
+    <path d="M300 80 410 120M300 80 410 200M300 160 410 120M300 160 410 200M300 240 410 120M300 240 410 200"/>
+  </g>
+  <g stroke="#fff" stroke-width="2.4" stroke-dasharray="6 300" stroke-linecap="round">
+    <path d="M70 160 190 120 300 160 410 120"><animate attributeName="stroke-dashoffset" from="0" to="-360" dur="2.5s" repeatCount="indefinite"/></path>
+    <path d="M70 70 190 190 300 80 410 200"><animate attributeName="stroke-dashoffset" from="-100" to="-460" dur="3s" repeatCount="indefinite"/></path>
+  </g>
+  <g filter="url(#g)">
+    <g fill="#04060f" stroke="#2ee6ff" stroke-width="3"><circle cx="70" cy="70" r="14"/><circle cx="70" cy="160" r="14"/><circle cx="70" cy="250" r="14"/></g>
+    <g fill="#04060f" stroke="#3b82ff" stroke-width="3"><circle cx="190" cy="50" r="12"/><circle cx="190" cy="120" r="12"/><circle cx="190" cy="190" r="12"/><circle cx="190" cy="260" r="12"/></g>
+    <g fill="#04060f" stroke="#7c5cff" stroke-width="3"><circle cx="300" cy="80" r="12"/><circle cx="300" cy="160" r="12"/><circle cx="300" cy="240" r="12"/></g>
+    <g fill="#a855ff"><circle cx="410" cy="120" r="15"/><circle cx="410" cy="200" r="15"/></g>
+  </g>
+  <g font-family="Inter, Segoe UI, sans-serif" font-size="13" fill="#9aa5d1" text-anchor="middle" font-weight="600">
+    <text x="70" y="300">Intrare</text><text x="245" y="300">Straturi ascunse</text><text x="410" y="250">Ieșire</text>
+  </g>
+</svg>

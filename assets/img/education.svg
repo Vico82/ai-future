@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none" role="img" aria-labelledby="t">
+  <title id="t">Tabletă cu lecție personalizată și toc de absolvire</title>
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="400" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#2ee6ff"/><stop offset="1" stop-color="#a855ff"/></linearGradient>
+    <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="70" y="80" width="260" height="190" rx="20" fill="#0b1230" stroke="url(#a)" stroke-width="3"/>
+  <rect x="88" y="98" width="224" height="154" rx="10" fill="#04060f"/>
+  <g stroke-linecap="round" stroke-width="10">
+    <path d="M110 130h80" stroke="#2ee6ff"/><path d="M110 160h140" stroke="#3b82ff" opacity=".6"/><path d="M110 185h110" stroke="#3b82ff" opacity=".6"/>
+  </g>
+  <rect x="110" y="208" width="180" height="14" rx="7" fill="#16204d"/>
+  <rect x="110" y="208" width="40" height="14" rx="7" fill="url(#a)"><animate attributeName="width" values="40;180;40" dur="4s" repeatCount="indefinite"/></rect>
+  <g filter="url(#g)" transform="translate(200 50)">
+    <path d="M-70 0 0-30 70 0 0 30z" fill="#16204d" stroke="url(#a)" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-40 14v24c0 8 18 16 40 16s40-8 40-16V14" stroke="url(#a)" stroke-width="3"/>
+    <path d="M70 0v36" stroke="#a855ff" stroke-width="3" stroke-linecap="round"/><circle cx="70" cy="40" r="6" fill="#a855ff"/>
+  </g>
+  <g fill="#2ee6ff" filter="url(#g)"><circle cx="280" cy="130" r="6"><animate attributeName="opacity" values="1;.2;1" dur="1.5s" repeatCount="indefinite"/></circle></g>
+</svg>
