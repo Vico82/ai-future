@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none" role="img" aria-labelledby="t">
+  <title id="t">Inimă scanată de AI cu puls și analiză medicală</title>
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="400" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#2ee6ff"/><stop offset="1" stop-color="#a855ff"/></linearGradient>
+    <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="30" y="30" width="340" height="260" rx="24" fill="#0b1230" stroke="url(#a)" stroke-width="3"/>
+  <path d="M200 230c-60-40-90-70-90-104 0-24 18-42 42-42 20 0 36 12 48 30 12-18 28-30 48-30 24 0 42 18 42 42 0 34-30 64-90 104z" stroke="url(#a)" stroke-width="4" fill="#a855ff" fill-opacity=".12" filter="url(#g)">
+    <animate attributeName="fill-opacity" values=".08;.3;.08" dur="1s" repeatCount="indefinite"/>
+  </path>
+  <path d="M50 160h80l14-30 20 60 18-50 12 20h156" stroke="#2ee6ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#g)" stroke-dasharray="420" stroke-dashoffset="420">
+    <animate attributeName="stroke-dashoffset" values="420;0;-420" dur="2.6s" repeatCount="indefinite"/>
+  </path>
+  <g stroke="#2ee6ff" stroke-width="3" stroke-linecap="round"><path d="M56 56h28M56 56v28"/><path d="M344 56h-28M344 56v28"/><path d="M56 264h28M56 264v-28"/><path d="M344 264h-28M344 264v-28"/></g>
+  <rect x="250" y="244" width="94" height="28" rx="14" fill="#34f5a4" fill-opacity=".15" stroke="#34f5a4" stroke-width="1.5"/>
+  <text x="297" y="263" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#34f5a4">AI: 98%</text>
+</svg>

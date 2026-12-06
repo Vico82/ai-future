@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none" role="img" aria-labelledby="t">
+  <title id="t">Mașină autonomă care scanează drumul cu senzori</title>
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="400" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#2ee6ff"/><stop offset="1" stop-color="#a855ff"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2ee6ff" stop-opacity=".5"/><stop offset="1" stop-color="#2ee6ff" stop-opacity="0"/></linearGradient>
+    <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <path d="M0 250h400" stroke="#16204d" stroke-width="4"/>
+  <path d="M0 270h400" stroke="#3b82ff" stroke-opacity=".5" stroke-width="3" stroke-dasharray="30 24"><animate attributeName="stroke-dashoffset" from="0" to="54" dur=".6s" repeatCount="indefinite"/></path>
+  <path d="M300 190 400 150v90z" fill="url(#beam)"/>
+  <g filter="url(#g)">
+    <path d="M60 220v-30c0-10 8-18 18-18h30l36-40h100l44 40h20c12 0 20 8 20 20v28z" fill="#0b1230" stroke="url(#a)" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M154 140h44v32h-74zM210 140h28l34 32h-62z" fill="#3b82ff" fill-opacity=".25" stroke="#2ee6ff" stroke-width="2"/>
+    <circle cx="112" cy="222" r="24" fill="#04060f" stroke="url(#a)" stroke-width="4"/><circle cx="112" cy="222" r="8" fill="#2ee6ff"/>
+    <circle cx="262" cy="222" r="24" fill="#04060f" stroke="url(#a)" stroke-width="4"/><circle cx="262" cy="222" r="8" fill="#a855ff"/>
+    <rect x="178" y="116" width="26" height="12" rx="4" fill="#a855ff"/>
+  </g>
+  <g stroke="#a855ff" stroke-width="2" fill="none" opacity=".8">
+    <circle cx="191" cy="112" r="20"><animate attributeName="r" values="10;70" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="2s" repeatCount="indefinite"/></circle>
+    <circle cx="191" cy="112" r="20"><animate attributeName="r" values="10;70" dur="2s" begin="1s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="2s" begin="1s" repeatCount="indefinite"/></circle>
+  </g>
+  <rect x="330" y="60" width="40" height="40" rx="6" stroke="#34f5a4" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="350" y="118" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="700" fill="#34f5a4">obstacol</text>
+</svg>

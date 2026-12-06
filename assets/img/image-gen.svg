@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" fill="none" role="img" aria-labelledby="t">
+  <title id="t">Text transformat de AI într-o imagine cu munți și soare</title>
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="400" y2="320" gradientUnits="userSpaceOnUse"><stop stop-color="#2ee6ff"/><stop offset="1" stop-color="#a855ff"/></linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3b1d8f"/><stop offset=".6" stop-color="#7c3aed"/><stop offset="1" stop-color="#ff4fd8"/></linearGradient>
+    <clipPath id="c"><rect x="170" y="40" width="200" height="240" rx="18"/></clipPath>
+    <filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect x="20" y="110" width="120" height="100" rx="16" fill="#0b1230" stroke="#2ee6ff" stroke-width="2.5"/>
+  <g stroke="#9aa5d1" stroke-width="6" stroke-linecap="round"><path d="M40 140h80"/><path d="M40 160h60"/><path d="M40 180h70"/></g>
+  <path d="M140 160h26" stroke="url(#a)" stroke-width="3" stroke-dasharray="4 6"><animate attributeName="stroke-dashoffset" from="20" to="0" dur=".8s" repeatCount="indefinite"/></path>
+  <g clip-path="url(#c)">
+    <rect x="170" y="40" width="200" height="240" fill="url(#sky)"/>
+    <circle cx="300" cy="140" r="34" fill="#ffd36e" filter="url(#g)"/>
+    <path d="M170 280V210l50-60 40 46 30-30 80 70v44z" fill="#0b1230"/>
+    <path d="M170 280v-40l70-40 60 30 70-20v70z" fill="#16204d"/>
+    <g stroke="#fff" stroke-opacity=".08"><path d="M190 40v240M210 40v240M230 40v240M250 40v240M270 40v240M290 40v240M310 40v240M330 40v240M350 40v240"/><path d="M170 60h200M170 80h200M170 100h200M170 120h200M170 140h200M170 160h200M170 180h200M170 200h200M170 220h200M170 240h200M170 260h200"/></g>
+    <rect x="170" y="40" width="200" height="14" fill="#2ee6ff" opacity=".35"><animate attributeName="y" values="40;266;40" dur="3.5s" repeatCount="indefinite"/></rect>
+  </g>
+  <rect x="170" y="40" width="200" height="240" rx="18" stroke="url(#a)" stroke-width="3"/>
+  <g fill="#2ee6ff" filter="url(#g)"><path d="M380 24l4 11 11 4-11 4-4 11-4-11-11-4 11-4z"/></g>
+</svg>

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ro" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tehnologii AI — AI FUTURE</title>
+  <meta name="description" content="Tehnologii AI: ChatGPT și asistenți virtuali, robotică, generare de imagini, AI în medicină, educație și transport.">
+  <meta name="theme-color" content="#04060f">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#continut">Sari la conținut</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <nav class="container nav" aria-label="Navigare principală">
+      <a class="logo" href="index.html" aria-label="AI FUTURE – pagina principală">
+        <img class="logo-mark" src="assets/img/logo.svg" alt="" width="40" height="40">
+        <span>AI <b>FUTURE</b></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Deschide meniul" aria-expanded="false" aria-controls="meniu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="meniu">
+        <li><a href="index.html">Acasă</a></li>
+        <li><a href="tehnologii.html" aria-current="page">Tehnologii AI</a></li>
+        <li><a href="viitor.html">Viitorul AI</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="continut">
+    <!-- ===== HERO ===== -->
+    <section class="hero hero-sm">
+      <canvas id="neural-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot"></span>Tehnologii AI</span>
+          <h1>Tehnologiile care <span class="gradient-text">schimbă lumea</span></h1>
+          <p class="hero-lead">
+            De la asistenți virtuali care conversează ca oamenii, la roboți, imagini create din cuvinte și
+            mașini care se conduc singure — iată cum arată inteligența artificială în acțiune.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#asistenti">Explorează
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="#domenii">AI în domenii-cheie</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit o1" aria-hidden="true"></div>
+          <div class="orbit o2" aria-hidden="true"></div>
+          <img src="assets/img/robot.svg" alt="Robot futurist cu ochi albaștri luminoși" width="400" height="400">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PREZENTARE GENERALĂ ===== -->
+    <section class="section" style="padding-top:2rem">
+      <div class="container">
+        <div class="grid grid-3">
+          <a class="card reveal" data-tilt data-delay="1" href="#asistenti">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg></div>
+            <h3>ChatGPT și asistenți virtuali</h3>
+            <p>Programe care înțeleg și generează limbaj natural.</p>
+          </a>
+          <a class="card reveal" data-tilt data-delay="2" href="#robotica">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V4M9 13h.01M15 13h.01M2 12v3M22 12v3"/><circle cx="12" cy="3" r="1"/></svg></div>
+            <h3>Robotică</h3>
+            <p>Mașini fizice care percep mediul și acționează autonom.</p>
+          </a>
+          <a class="card reveal" data-tilt data-delay="3" href="#imagini">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg></div>
+            <h3>Generare de imagini</h3>
+            <p>Ilustrații și fotografii create pornind de la o descriere.</p>
+          </a>
+          <a class="card reveal" data-tilt data-delay="1" href="#domenii">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div>
+            <h3>AI în medicină</h3>
+            <p>Diagnostic mai rapid și tratamente personalizate.</p>
+          </a>
+          <a class="card reveal" data-tilt data-delay="2" href="#domenii">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></div>
+            <h3>AI în educație</h3>
+            <p>Lecții adaptate ritmului fiecărui elev.</p>
+          </a>
+          <a class="card reveal" data-tilt data-delay="3" href="#domenii">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17h14M6 17l1.5-6h9L18 17"/><circle cx="8" cy="18" r="2"/><circle cx="16" cy="18" r="2"/><path d="M9 7l3-3 3 3"/></svg></div>
+            <h3>AI în transport</h3>
+            <p>Vehicule autonome și trafic mai sigur.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CHATGPT ȘI ASISTENȚI ===== -->
+    <section class="section section-alt" id="asistenti">
+      <div class="container">
+        <div class="split">
+          <div class="reveal">
+            <span class="eyebrow">01 · Limbaj natural</span>
+            <h2>ChatGPT și <span class="gradient-text">asistenții virtuali</span></h2>
+            <p>
+              <strong>ChatGPT</strong> este un chatbot bazat pe un <strong>model mare de limbaj</strong>
+              (LLM – <em>Large Language Model</em>). A fost antrenat pe cantități uriașe de text și a învățat
+              să prezică, cuvânt cu cuvânt, cea mai potrivită continuare a unei propoziții. Așa reușește să
+              răspundă la întrebări, să scrie compuneri, să explice lecții sau să traducă texte.
+            </p>
+            <p>
+              Alături de el există și alți asistenți bazați pe AI: chatboți conversaționali precum Claude sau
+              Gemini, dar și asistenții vocali din telefoane și boxe inteligente, care pot seta alarme, porni
+              muzica sau controla becurile din casă.
+            </p>
+            <div class="chips">
+              <span class="chip">Răspunsuri la întrebări</span>
+              <span class="chip">Rezumate</span>
+              <span class="chip">Traduceri</span>
+              <span class="chip">Explicații pas cu pas</span>
+              <span class="chip">Idei creative</span>
+            </div>
+          </div>
+          <div class="media reveal" data-delay="2">
+            <img src="assets/img/chat-ai.svg" alt="Bule de conversație între un utilizator și un asistent AI" width="400" height="320" loading="lazy">
+          </div>
+        </div>
+
+        <div class="section-head reveal" style="margin-top:4.5rem;margin-bottom:2rem">
+          <h2 style="font-size:clamp(1.4rem,3vw,2rem)">Încearcă un asistent demonstrativ</h2>
+          <p>Apasă pe o întrebare și vezi cum ar putea răspunde un asistent virtual.</p>
+        </div>
+        <div class="chat-demo reveal">
+          <div class="chat-top" aria-hidden="true"><i></i><i></i><i></i>Asistent AI · demonstrație</div>
+          <div class="chat-body" id="chat-body" aria-live="polite">
+            <div class="msg bot">Salut! 👋 Sunt un asistent virtual demonstrativ. Alege o întrebare de mai jos.</div>
+          </div>
+          <div class="chat-prompts">
+            <button type="button" data-ask="ce">Ce ești tu, de fapt?</button>
+            <button type="button" data-ask="teme">Îmi poți face temele?</button>
+            <button type="button" data-ask="gresesc">Poți să greșești?</button>
+            <button type="button" data-ask="poezie">Scrie o poezie scurtă despre AI</button>
+          </div>
+        </div>
+        <p class="chat-note">Răspunsurile sunt scrise dinainte, ca exemplu. Demonstrația nu trimite date nicăieri.</p>
+      </div>
+    </section>
+
+    <!-- ===== ROBOTICĂ ===== -->
+    <section class="section" id="robotica">
+      <div class="container">
+        <div class="split reverse">
+          <div class="reveal">
+            <span class="eyebrow">02 · Mașini inteligente</span>
+            <h2><span class="gradient-text">Robotica</span> și inteligența artificială</h2>
+            <p>
+              Un robot este o mașină care poate <strong>percepe</strong> mediul prin senzori (camere, microfoane,
+              senzori de distanță), poate <strong>gândi</strong> cu ajutorul unui program și poate
+              <strong>acționa</strong> prin motoare și brațe mecanice. Inteligența artificială este „creierul”
+              care îi permite să se adapteze la situații noi.
+            </p>
+            <ul class="check-list">
+              <li>Roboții industriali asamblează mașini și electronice cu precizie de milimetru.</li>
+              <li>Roboții aspirator își fac singuri harta casei și ocolesc obstacolele.</li>
+              <li>Roboții chirurgicali ajută medicii la operații foarte delicate.</li>
+              <li>Roverele de pe Marte explorează planeta și aleg singure traseul.</li>
+            </ul>
+          </div>
+          <div class="media reveal" data-delay="2">
+            <img src="assets/img/robot.svg" alt="Robot futurist cu brațe și senzori luminoși" width="400" height="400" loading="lazy">
+          </div>
+        </div>
+        <div class="grid grid-4" style="margin-top:3.5rem">
+          <article class="card reveal" data-tilt data-delay="1">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
+            <h3>Vedere artificială</h3>
+            <p>Camerele și AI-ul recunosc obiecte, oameni și obstacole.</p>
+          </article>
+          <article class="card reveal" data-tilt data-delay="2">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div>
+            <h3>Senzori</h3>
+            <p>Măsoară distanța, temperatura, presiunea și mișcarea.</p>
+          </article>
+          <article class="card reveal" data-tilt data-delay="3">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9"/><path d="M12 7v5l3 3M21 3v5h-5"/></svg></div>
+            <h3>Învățare prin încercări</h3>
+            <p>Roboții învață să meargă sau să apuce obiecte exersând de mii de ori.</p>
+          </article>
+          <article class="card reveal" data-tilt data-delay="4">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14 20c0-2.5 1.5-4.5 3-5 2 .5 4 2.3 4 5"/></svg></div>
+            <h3>Coboți</h3>
+            <p>Roboți colaborativi care lucrează în siguranță alături de oameni.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GENERARE DE IMAGINI ===== -->
+    <section class="section section-alt" id="imagini">
+      <div class="container split">
+        <div class="reveal">
+          <span class="eyebrow">03 · Creativitate</span>
+          <h2>Generarea de <span class="gradient-text">imagini cu AI</span></h2>
+          <p>
+            Generatoarele de imagini transformă un text (numit <strong>„prompt”</strong>) într-o imagine nouă.
+            Scrii, de exemplu, „un oraș plutitor la apus, în stil pictură” și, în câteva secunde, AI-ul creează
+            o ilustrație care nu a existat niciodată.
+          </p>
+          <p>
+            Majoritatea folosesc <strong>modele de difuzie</strong>: pornesc de la o imagine plină de „zgomot”
+            (puncte aleatorii) și o curăță pas cu pas, ghidate de textul tău, până apare imaginea finală.
+          </p>
+          <ul class="check-list">
+            <li>Utilizări: ilustrații, design, prototipuri de jocuri, afișe, efecte speciale.</li>
+            <li>Atenție la <strong>deepfake-uri</strong> — imagini false care par reale.</li>
+            <li>Imaginile generate trebuie marcate ca fiind create cu AI.</li>
+          </ul>
+        </div>
+        <div class="media reveal" data-delay="2">
+          <img src="assets/img/image-gen.svg" alt="Un text transformat de AI într-o imagine cu munți și soare" width="400" height="320" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DOMENII: MEDICINĂ, EDUCAȚIE, TRANSPORT ===== -->
+    <section class="section" id="domenii">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">04 · Aplicații</span>
+          <h2>AI în domenii-cheie</h2>
+          <p>Alege un domeniu pentru a vedea cum îl transformă inteligența artificială.</p>
+        </div>
+        <div data-tabs>
+          <div class="tabs reveal" role="tablist" aria-label="Domenii de aplicare a AI">
+            <button class="tab-btn" type="button" role="tab" id="tab-med" aria-controls="panel-med" aria-selected="true">🩺 Medicină</button>
+            <button class="tab-btn" type="button" role="tab" id="tab-edu" aria-controls="panel-edu" aria-selected="false" tabindex="-1">🎓 Educație</button>
+            <button class="tab-btn" type="button" role="tab" id="tab-tra" aria-controls="panel-tra" aria-selected="false" tabindex="-1">🚗 Transport</button>
+          </div>
+
+          <div class="tab-panel" id="panel-med" role="tabpanel" aria-labelledby="tab-med">
+            <div class="panel-box">
+              <img src="assets/img/medicine.svg" alt="Inimă analizată de AI pe un monitor medical" width="400" height="320" loading="lazy">
+              <div>
+                <h3>AI în medicină</h3>
+                <p>
+                  Inteligența artificială îi ajută pe medici să pună diagnostice mai rapid și mai precis.
+                  Poate analiza radiografii, tomografii sau imagini ale pielii și poate observa semne
+                  de boală greu de văzut cu ochiul liber.
+                </p>
+                <ul class="check-list">
+                  <li>Detectarea timpurie a unor forme de cancer pe imagini medicale.</li>
+                  <li>Descoperirea mai rapidă a unor medicamente noi.</li>
+                  <li>Prezicerea structurii proteinelor (proiectul AlphaFold).</li>
+                  <li>Ceasuri inteligente care pot semnala un ritm cardiac neregulat.</li>
+                </ul>
+                <div class="chips"><span class="chip">Decizia finală aparține mereu medicului</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="panel-edu" role="tabpanel" aria-labelledby="tab-edu" hidden>
+            <div class="panel-box">
+              <img src="assets/img/education.svg" alt="Tabletă cu o lecție personalizată și un toc de absolvent" width="400" height="320" loading="lazy">
+              <div>
+                <h3>AI în educație</h3>
+                <p>
+                  În școală, AI-ul poate deveni un fel de profesor particular disponibil oricând. Platformele
+                  educaționale inteligente observă unde greșește un elev și îi propun exerciții potrivite
+                  nivelului său.
+                </p>
+                <ul class="check-list">
+                  <li>Lecții personalizate în funcție de ritmul fiecărui elev.</li>
+                  <li>Explicații suplimentare și exemple pentru noțiunile dificile.</li>
+                  <li>Aplicații de învățat limbi străine cu exerciții adaptive.</li>
+                  <li>Subtitrări automate și instrumente pentru elevii cu dizabilități.</li>
+                </ul>
+                <div class="chips"><span class="chip">AI te ajută să înveți, nu învață în locul tău</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="panel-tra" role="tabpanel" aria-labelledby="tab-tra" hidden>
+            <div class="panel-box">
+              <img src="assets/img/transport.svg" alt="Mașină autonomă care detectează un obstacol cu senzori" width="400" height="320" loading="lazy">
+              <div>
+                <h3>AI în transport</h3>
+                <p>
+                  Mașinile autonome folosesc camere, radare și senzori <strong>LiDAR</strong> pentru a „vedea”
+                  drumul, iar AI-ul decide în timp real când să frâneze, să accelereze sau să schimbe banda.
+                  În unele orașe circulă deja taxiuri fără șofer.
+                </p>
+                <ul class="check-list">
+                  <li>Sisteme de asistență: frânare automată, menținerea benzii.</li>
+                  <li>Semafoare inteligente care reduc ambuteiajele.</li>
+                  <li>Optimizarea rutelor pentru livrări și transport public.</li>
+                  <li>Drone de livrare și trenuri cu pilot automat.</li>
+                </ul>
+                <div class="chips"><span class="chip">Scop: mai puține accidente și mai puțină poluare</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATISTICI ===== -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">În cifre</span>
+          <h2>AI-ul în câteva cifre</h2>
+          <p>Câteva repere care arată cât de repede a crescut această tehnologie.</p>
+        </div>
+        <div class="stats">
+          <div class="stat reveal" data-delay="1"><span class="num" data-count="100" data-suffix=" mil.">0</span><span class="label">utilizatori ChatGPT în doar ~2 luni de la lansare</span></div>
+          <div class="stat reveal" data-delay="2"><span class="num" data-count="2022">0</span><span class="label">anul în care ChatGPT a fost lansat public</span></div>
+          <div class="stat reveal" data-delay="3"><span class="num" data-count="200" data-suffix=" mil.+">0</span><span class="label">structuri de proteine prezise de AlphaFold</span></div>
+          <div class="stat reveal" data-delay="4"><span class="num" data-count="1961">0</span><span class="label">primul robot industrial într-o fabrică</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="cta reveal">
+          <h2>Ce ne rezervă <span class="gradient-text">viitorul</span>?</h2>
+          <p>Descoperă oportunitățile, riscurile și regulile unei utilizări responsabile a inteligenței artificiale.</p>
+          <div class="hero-actions">
+            <a class="btn" href="viitor.html">Viitorul AI
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="index.html">Înapoi la Acasă</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="logo" href="index.html" aria-label="AI FUTURE – pagina principală">
+            <img class="logo-mark" src="assets/img/logo.svg" alt="" width="40" height="40">
+            <span>AI <b>FUTURE</b></span>
+          </a>
+          <p style="margin-top:1rem">Proiect școlar la disciplina TIC despre inteligența artificială: ce este, ce poate face și cum o folosim responsabil.</p>
+        </div>
+        <div>
+          <h4>Pagini</h4>
+          <ul>
+            <li><a href="index.html">Acasă</a></li>
+            <li><a href="tehnologii.html">Tehnologii AI</a></li>
+            <li><a href="viitor.html">Viitorul AI</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Pe această pagină</h4>
+          <ul>
+            <li><a href="#asistenti">ChatGPT și asistenți</a></li>
+            <li><a href="#robotica">Robotică</a></li>
+            <li><a href="#imagini">Generare de imagini</a></li>
+            <li><a href="#domenii">Medicină, educație, transport</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="credit">Realizat de Victor Margineanu</span>
+        <span>© <span data-year>2026</span> AI FUTURE · Proiect TIC</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Înapoi sus">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
